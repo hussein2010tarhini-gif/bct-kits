@@ -7,6 +7,7 @@ Download them from the official page: **https://www.bettercalltarhini.com/kits**
 
 | Tool | What it does |
 |---|---|
+| BCT Test | Checks a laptop's hardware in a few minutes (screen, keyboard, battery, disk health, USB ports, camera…) and saves a report. |
 | BCT Drivers Installer | Finds the drivers your Windows 10 / 11 PC is missing and installs them from Windows Update. Opens your laptop maker's support page for BIOS updates. |
 | BCT Windows 11 | Coming soon |
 | BCT After Format | Coming soon |
