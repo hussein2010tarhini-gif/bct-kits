@@ -3,6 +3,8 @@
 Free Windows tools from **Better Call Tarhini** (laptop sales & repair, Beirut).
 Download them from the official page: **https://www.bettercalltarhini.com/kits**
 
+> **Beta versions.** All BCT Kits tools are still being tested and may have bugs. Back up your files first and read the Terms of Use: https://www.bettercalltarhini.com/kits/terms
+
 | Tool | What it does |
 |---|---|
 | BCT Drivers Installer | Finds the drivers your Windows 10 / 11 PC is missing and installs them from Windows Update. Opens your laptop maker's support page for BIOS updates. |
